@@ -68,7 +68,7 @@ Decide this before any backend code: every job below rests on it.
 | Who the run belongs to | When | How | Page |
 | --- | --- | --- | --- |
 | Their app's own account | Work with no person behind it (a nightly job, an import) | A service account's API key on the backend | https://stigmer.ai/docs/guides/authentication/service-accounts |
-| The signed-in user, from the browser | The user chats in the app | A token minted per user by the backend, or federation where their sign-in is OIDC (Cloud and Enterprise) | https://stigmer.ai/docs/guides/authentication/product-users, https://stigmer.ai/docs/guides/authentication/federation/overview |
+| The signed-in user, from the browser | The user chats in the app | A token minted per user by the backend, or federation where their sign-in is OIDC (Cloud and Enterprise) | https://stigmer.ai/docs/guides/authentication/product-users, https://stigmer.ai/docs/guides/authentication/federation |
 | The signed-in user, from the backend | The backend starts work the user owns (a run on their upload) | A second client on a token minted for the user, kept in a token cache | https://stigmer.ai/docs/guides/authentication/product-users ("From your backend, as the user") |
 | A business customer, walled off | Customers must never see each other's conversations, files or keys | An organization per customer, people landing there by minted token or federation | https://stigmer.ai/docs/getting-started/one-organization-per-customer |
 
@@ -224,9 +224,9 @@ through the runner the agent's conversations use: the names the agent sees are
 
 Climb only as far as the ask needs; each level keeps everything below it
 Stigmer's. Pages: https://stigmer.ai/docs/getting-started/make-the-chat-your-own,
-https://stigmer.ai/docs/sdk/theme/theming,
+https://stigmer.ai/docs/sdk/theme,
 https://stigmer.ai/docs/channels/embed-an-agent,
-https://stigmer.ai/docs/sdk/react-core/build-a-chat,
+https://stigmer.ai/docs/sdk/react-core,
 https://stigmer.ai/docs/sdk/streaming.
 
 1. **Their look**: a theme class overriding the `--stgm-*` tokens (color
